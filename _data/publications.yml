@@ -7,6 +7,9 @@
     - "Damiano Fornasiere"
     - "Mirko Bronzi"
     - "Spencer Kitts"
+  equal_supervisors:
+    - "Yoshua Bengio"
+    - "Oliver Richardson"
   summary: "Language models can detect and distinguish perturbations to their activations, raising questions about introspection and awareness of training conditions."
   url: "https://arxiv.org/abs/2604.17465"
   status: "Preprint"
@@ -16,6 +19,10 @@
   featured: true
   year: 2026
   authors: "Mohamed Amine Merzouk, Dmitri Carpov, Mirko Bronzi, Damiano Fornasiere, Adam Oberman"
+  equal_contributors:
+    - "Mohamed Amine Merzouk"
+    - "Dmitri Carpov"
+    - "Mirko Bronzi"
   equal_supervisors:
     - "Damiano Fornasiere"
     - "Adam Oberman"
